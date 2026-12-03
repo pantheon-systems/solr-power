@@ -3169,15 +3169,15 @@
                     "type": "custom"
                 },
                 {
-                    "url": "https:\/\/github.com\/fabpot",
+                    "url": "https://github.com/fabpot",
                     "type": "github"
                 },
                 {
-                    "url": "https:\/\/github.com\/nicolas-grekas",
+                    "url": "https://github.com/nicolas-grekas",
                     "type": "github"
                 },
                 {
-                    "url": "https:\/\/tidelift.com\/funding\/github\/packagist\/symfony\/symfony",
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
                     "type": "tidelift"
                 }
             ],
