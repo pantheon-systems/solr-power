@@ -20,8 +20,8 @@
     "grunt-contrib-uglify": "~5.2.2",
     "grunt-contrib-watch": "^1.1.0",
     "grunt-sass": "~4.1.0",
-    "postcss": "^8.5.34",
-    "sass": "^1.108.2"
+    "postcss": "^8.5.35",
+    "sass": "^1.109.0"
   },
   "browserslist": [
     "last 5 versions"
